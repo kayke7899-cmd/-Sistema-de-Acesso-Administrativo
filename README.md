@@ -1,53 +1,58 @@
-# Sistema-de-Acesso-Administrativo
-
+# Sistema de Acesso Administrativo
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?logo=visual-studio-code&logoColor=white)
 
+Sistema simples em **Python** para cadastro de usuários com área restrita ao administrador. O projeto foi desenvolvido para praticar validação de entrada, controle de fluxo, estruturas de repetição e manipulação de listas.
 
+> Projeto educacional: os dados ficam apenas em memória e as credenciais administrativas de demonstração estão definidas no código. Não utilize esta abordagem em um sistema real.
 
-Este é um sistema simples em Python que permite o cadastro de usuários e oferece funcionalidades restritas ao administrador. O objetivo principal é demonstrar conceitos básicos de programação, como validação de entrada, controle de fluxo e manipulação de listas.
+## ✨ Funcionalidades
 
-##  Funcionalidades
+- Login administrativo com limite de três tentativas
+- Cadastro de usuários com nome, e-mail, senha e CPF
+- Validação de domínio de e-mail, tamanho mínimo da senha e CPF com 11 dígitos
+- Verificação de duplicidade nos dados cadastrados
+- Listagem dos usuários cadastrados
+- Menu para cadastrar, visualizar usuários ou encerrar o sistema
 
-- **Login Administrativo**:  
-  - Acesso protegido por email e senha pré-definidos (`admin@sistema.com` / `123456`)
-  - Limite de 3 tentativas antes do encerramento automático do sistema
+## 🛠️ Tecnologias e conceitos
 
-- **Cadastro de Usuários**:  
-  - Coleta nome, email (com domínio permitido), senha (mínimo 6 caracteres) e CPF (11 dígitos numéricos)
-  - Validações rigorosas para evitar duplicidade ou dados inválidos
+- **Python 3**
+- Estruturas de controle: `while`, `if`/`elif`/`else` e `for`
+- Listas para armazenamento temporário
+- F-strings para formatação da saída
+- Validação de entrada de dados
+- **VS Code** como editor de código
 
-- **Visualização dos Usuários Cadastrados**:  
-  - Lista todos os usuários com seus respectivos dados formatados
+## 🗂️ Estrutura do projeto
 
-- **Encerramento Seguro do Sistema**
+```text
+-Sistema-de-Acesso-Administrativo/
+├── funçoes do administrador.py   # Código principal do sistema
+└── README.md
+```
 
-##  Tecnologias e Ferramentas Utilizadas
+## 🚀 Como executar
 
-- **Linguagem**: Python 3.x
-- **Editor de Código**: [Visual Studio Code (VS Code)](https://code.visualstudio.com/)
-- **Conceitos Aplicados**:
-  - Estruturas de controle: `while`, `if/else`, `for`
-  - Manipulação de Listas para armazenamento temporário
-  - Formatação de strings (f-strings)
-  - Validação de entrada de dados
+Pré-requisito: **Python 3** instalado.
 
-##  Como Executar
+```bash
+git clone https://github.com/kayke7899-cmd/-Sistema-de-Acesso-Administrativo.git
+cd -- -Sistema-de-Acesso-Administrativo
+python "funçoes do administrador.py"
+```
 
-1. Certifique-se de ter o **Python** instalado na sua máquina.
-2. Recomenda-se o uso do **VS Code** para editar e executar o script.
-3. Clone este repositório ou baixe o arquivo `.py`.
-4. Execute o script diretamente no terminal do VS Code:
-   ```bash
-   python funçoes_do_administrador.py
+No Linux e no macOS, use `python3` no lugar de `python`, se necessário.
 
-## Exemplo de Uso
+Para testar o acesso administrativo de demonstração, utilize as credenciais definidas no código-fonte.
 
+## 💻 Exemplo de uso
+
+```text
 === ACESSO RESTRITO AO ADMINISTRADOR ===
 
 Digite o email do administrador: admin@sistema.com
-
 Digite a senha do administrador: 123456
 
 Acesso de Administrador concedido!
@@ -56,7 +61,15 @@ Escolha uma opção:
 1 - Cadastrar usuário
 2 - Verificar usuários cadastrados
 3 - Sair do sistema
+```
 
-**Desenvolvido por Kayke Augusto – Estudante de Análise e Desenvolvimento de Sistemas**
+## 👤 Autor
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kayke%20Augusto-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kayke-augusto-473264413)
+**Kayke Augusto** — estudante de Análise e Desenvolvimento de Sistemas
+
+- GitHub: [@kayke7899-cmd](https://github.com/kayke7899-cmd)
+- LinkedIn: [Kayke Augusto](https://www.linkedin.com/in/kayke-augusto-473264413)
+
+---
+
+Projeto desenvolvido para fins educacionais.
